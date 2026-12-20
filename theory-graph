@@ -1,0 +1,15 @@
+#Kathmandu City Map (Graph)
+A graph is a data structure consisting of nodes and edges. 
+In this Prolog program, different places of Kathmandu Valley are represented as nodes, and roads connecting them are represented as edges.
+Prolog facts and rules are used to represent connections and find possible paths between different locations.
+                 Kathmandu
+                /    |     \
+               /     |      \
+          Lalitpur Kirtipur Bhaktapur
+           /  \                 |
+          /    \                |
+      Godawari  Kirtipur       Thimi
+                               /   \
+                              /     \
+                         Kathmandu  Sankhu
+      FIG: Kathmandu city map
